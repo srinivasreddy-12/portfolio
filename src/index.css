@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 7%; /* Very dark grey/black */
+    --foreground: 0 0% 100%; /* White */
+    --primary: 255 60% 82%; /* Lavender/Pastel Purple */
+    --secondary: 0 0% 12%;
+    --accent: 255 60% 82%; 
+    --muted: 0 0% 63%;
+    --card: 0 0% 10%;
+  }
+
+  .dark {
+    --background: 0 0% 7%;
+    --foreground: 0 0% 100%;
+    --primary: 255 60% 82%;
+    --secondary: 0 0% 12%;
+    --accent: 255 60% 82%;
+    --muted: 0 0% 63%;
+    --card: 0 0% 10%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-primary selection:text-black;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-outfit;
+  }
+}
+
+@layer utilities {
+  .font-outfit {
+    font-family: 'Outfit', sans-serif;
+  }
+}
